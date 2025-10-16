@@ -63,19 +63,3 @@ Exponential Smoothing (ES)
 
 Double Exponential Smoothing (DES)
 
-Keywords
-Quantitative Finance, Algorithmic Trading, Financial Modeling, Time Series Forecasting,
-Risk Management, Option Pricing, GARCH, ARIMA, Optimization Algorithms, Monte Carlo Simulation,
-Portfolio Analysis, Python, Machine Learning for Finance
-
-Getting Started
-
-Clone this repository
-git clone https://github.com/yourusername/quant-finance-models.git
-
-cd quant-finance-models
-
-Install dependencies
-pip install -r requirements.txt
-
-Explore the tutorials in the "tutorials" folder.
