@@ -1,62 +1,81 @@
-# Quantitative finance models and algorithms
+Quantitative Finance Models and Algorithms
 
-[v0.3](CHANGELOG.md)
+A curated collection of quantitative finance models, optimization algorithms, and time series forecasting techniques for asset pricing, risk management, and algorithmic trading research.
 
-Collection of models with optimization algorithms for Time series analysis, algorithmic forecasting, quantitative research and risk-management.
+Overview:
 
-### Assets pricing and Optimization models
+This repository provides practical implementations of key financial modeling and data-driven forecasting methods.
+Each model includes step-by-step Jupyter notebooks, clear mathematical explanations, and ready-to-run code for quantitative research, portfolio optimization, and predictive analytics.
 
+Asset Pricing and Optimization Models
 
-[European Option Pricing](tutorials/Option-pricing.ipynb)
-- European option pricing via Monte-Carlo simulation, Black-Scholes model
-- discretization error estimate
-- sensitivity analysis of option price to strike and volatility
-- sensitivity of discretization error to number of simulations
+European Option Pricing 
 
-![European option pricing](utils/options.png)
+Monte Carlo simulation for option valuation
 
+Black–Scholes model implementation
 
-[Linear Asset Pricing](tutorials/Linear-asset-pricing.ipynb)
-- linear asset pricing: FX income, capital budgeting, floating-rate notes
-- univariate concave nonlinear optimization of IRR-YTM using Brent method and binary grid search on subintervals
-- available as mixed integer programming problem, ready-to-use on [NISQ](https://arxiv.org/abs/1801.00862) devices
+Sensitivity analysis for strike price and volatility
 
+Discretization error estimation and convergence behavior
 
-### Time series analysis models
-[GJR-GARCH](tutorials/GJR-GARCH.ipynb)
-- Glosten-Jagannathan-Runkle GARCH(p, o, q)
-- unsupervised optimization of parameters
-- captures asymmetric shocks (leverage effect)
+Linear Asset Pricing 
 
+Linear pricing models for FX income, capital budgeting, and floating-rate notes
 
-[Seasonal ARIMA](tutorials/Seasonal-ARIMA.ipynb)
+IRR and YTM optimization using the Brent method
 
-- ARIMA(p, d, q)x(P, D, Q, s)
-- unsupervised optimization of AR, MA and Seasonal parameters
-- provides one-step-ahead predictions and out-of-sample forecast
+Mixed Integer Programming (MIP) formulation
 
-![SARIMAX](utils/arima.png)
+Quantum-ready implementation for NISQ devices
 
+Time Series Analysis and Forecasting
 
-[Holt-Winters model](tutorials/Holt-Winters.ipynb)  
+GJR-GARCH Model
 
-- triple exponential smoothing
-- cross-validation via Conjugate gradient, TNC
-- in-sample prediction and extrapolation
+Glosten–Jagannathan–Runkle GARCH(p, o, q)
 
-![Holt-Winter model](utils/hwm.png)
+Automatic parameter optimization
 
+Models asymmetric shocks and the leverage effect
 
-[Smoothing methods](tutorials/Smoothing-Methods.ipynb)
+Seasonal ARIMA (SARIMA) 
 
-- Moving average
-- Exponential smoothing
-- Double exponential smoothing
+ARIMA(p, d, q) × (P, D, Q, s)
 
-![Smoothing methods](utils/smoothing.png)
+Automated tuning for AR, MA, and seasonal parameters
 
+One-step-ahead and out-of-sample forecasting
 
-## License and Copyright
-Copyright (c) 2019 Oleksii Lialka
+Holt-Winters Model 
 
-Licensed under the [MIT License](LICENSE.md).
+Triple exponential smoothing for trend and seasonality
+
+Cross-validation using Conjugate Gradient and TNC optimization
+
+In-sample prediction and future extrapolation
+
+Smoothing Methods 
+
+Moving Average (MA)
+
+Exponential Smoothing (ES)
+
+Double Exponential Smoothing (DES)
+
+Keywords
+Quantitative Finance, Algorithmic Trading, Financial Modeling, Time Series Forecasting,
+Risk Management, Option Pricing, GARCH, ARIMA, Optimization Algorithms, Monte Carlo Simulation,
+Portfolio Analysis, Python, Machine Learning for Finance
+
+Getting Started
+
+Clone this repository
+git clone https://github.com/yourusername/quant-finance-models.git
+
+cd quant-finance-models
+
+Install dependencies
+pip install -r requirements.txt
+
+Explore the tutorials in the "tutorials" folder.
